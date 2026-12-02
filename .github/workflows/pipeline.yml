@@ -275,7 +275,7 @@ jobs:
           cat > notes.md <<'NOTES'
           Unsigned builds for study purposes. Get the right one for your device at https://perolanegra.github.io/code-call/
           - **Windows**: run `CodeCall-Windows-Setup.exe` (or the `.msi`); on the SmartScreen warning choose "More info" → "Run anyway".
-          - **macOS**: open `CodeCall-macOS.dmg`, drag the app to Applications, then right-click → Open (or run `xattr -dr com.apple.quarantine "/Applications/Chat Code.app"`).
+          - **macOS**: open `CodeCall-macOS.dmg`, drag the app to Applications, then right-click → Open (or run `xattr -dr com.apple.quarantine "/Applications/Code Call.app"`).
           - **iPhone / Android**: install the web app from the site (Add to Home Screen / Install app), no store needed.
           NOTES
           gh release create "v$VERSION" release/* \
